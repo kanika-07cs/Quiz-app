@@ -1,0 +1,49 @@
+.admin-dashboard {
+    padding: 20px;
+    text-align: center;
+  }
+  
+  .admin-dashboard h1 {
+    font-size: 2rem;
+    margin-bottom: 20px;
+  }
+  
+  .admin-dashboard p {
+    font-size: 1.2rem;
+    margin-bottom: 20px;
+  }
+  
+  .user-list {
+    margin-top: 20px;
+  }
+  
+  .user-list table {
+    width: 100%;
+    max-width: 600px;
+    margin: 0 auto;
+    border-collapse: collapse;
+  }
+  
+  .user-list th,
+  .user-list td {
+    padding: 10px;
+    border: 1px solid #ccc;
+  }
+  
+  .user-list th {
+    background-color: #007bff;
+    color: white;
+  }
+  
+  .user-list tr:nth-child(even) {
+    background-color: #f9f9f9;
+  }
+  
+  .user-list tr:hover {
+    background-color: #f1f1f1;
+  }
+  
+  .error {
+    color: #dc3545;
+    font-weight: bold;
+  }
